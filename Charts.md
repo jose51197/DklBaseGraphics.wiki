@@ -23,11 +23,11 @@ colors: pattern for coloring the bars.
 space: general variable to alter the space between the drawn chart.
 
 
-![](WaterfallGraph.png)
+![](https://github.com/jose51197/DklBaseGraphics/blob/master/WaterfallGraph.png)
 
 *Clicked behavior:
 
-![](WaterfallGraphClicked.png)
+![](https://github.com/jose51197/DklBaseGraphics/blob/master/WaterfallGraphClicked.png)
 
 -Bar chart:
 
@@ -53,8 +53,8 @@ w: how wide is the bar going to be.
 
 otherValues: Values to be represented in the bar separation. 
 
-![](BarGraph1.png)
+![](https://github.com/jose51197/DklBaseGraphics/blob/master/BarGraph1.png)
 
 *Clicked behavior:
 
-![](BarGraphClicked.png)
+![](https://github.com/jose51197/DklBaseGraphics/blob/master/BarGraphClicked.png)
